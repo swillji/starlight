@@ -7,6 +7,25 @@ export default defineConfig({
 	integrations: [
 		starlight({
 			title: 'My Docs',
+			head: [
+				{
+					tag: 'script',
+					attrs: {
+						async: true,
+						src: 'https://www.googletagmanager.com/gtag/js?id=G-9LLD6TE887',
+					},
+				},
+				{
+					tag: 'script',
+					content: [
+						'window.dataLayer = window.dataLayer || [];',
+						'function gtag(){dataLayer.push(arguments);}',
+						"gtag('js', new Date());",
+						'',
+						"gtag('config', 'G-9LLD6TE887');",
+					].join('\n'),
+				},
+			],
 			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/withastro/starlight' }],
 			sidebar: [
 				{
