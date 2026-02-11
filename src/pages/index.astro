@@ -1,0 +1,166 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base title="Oko Coffee — кофейня с обжаркой и завтраками" description="Oko Coffee — уютная кофейня с авторскими напитками, завтраками и собственной обжаркой зерна.">
+	<main>
+		<div class="container">
+			<header class="header">
+				<div class="brand">
+					<div class="brand-mark">OC</div>
+					<span>Oko Coffee</span>
+				</div>
+				<nav class="nav">
+					<a href="#menu">Меню</a>
+					<a href="#experience">Атмосфера</a>
+					<a href="#roastery">Обжарка</a>
+					<a href="#visit">Контакты</a>
+				</nav>
+			</header>
+
+			<section class="hero">
+				<div class="hero-card">
+					<span class="ribbon">городская кофейня</span>
+					<h1 class="hero-title">Кофе, который держит ритм города.</h1>
+					<p class="hero-copy">
+						Утренние фильтры, шелковый латте, завтраки весь день и уютная гостиная для встреч.
+						Мы варим кофе из зерна собственной обжарки и заботимся о каждом ритуале.
+					</p>
+					<div class="hero-actions">
+						<a class="button primary" href="#menu">Смотреть меню</a>
+						<a class="button ghost" href="#visit">Забронировать столик</a>
+					</div>
+				</div>
+				<div class="signature">
+					<h3>Подпись бариста</h3>
+					<p>
+						Каждый день мы настраиваем эспрессо под погоду и подбираем свежие лоты для
+						ручного заваривания. В Oko Coffee легко почувствовать себя дома — даже если
+						первый раз в городе.
+					</p>
+				</div>
+			</section>
+
+			<section id="menu" class="section">
+				<h2 class="section-title">Меню, которое хочется повторить</h2>
+				<div class="grid three">
+					<div class="card">
+						<h4>Кофейная классика</h4>
+						<div class="menu-item">
+							<p>Эспрессо</p>
+							<span>190 ₽</span>
+						</div>
+						<div class="menu-item">
+							<p>Флэт уайт</p>
+							<span>270 ₽</span>
+						</div>
+						<div class="menu-item">
+							<p>Капучино</p>
+							<span>250 ₽</span>
+						</div>
+						<div class="menu-item">
+							<p>Фильтр-кофе</p>
+							<span>220 ₽</span>
+						</div>
+					</div>
+					<div class="card">
+						<h4>Авторские напитки</h4>
+						<div class="menu-item">
+							<p>Латте с солёной карамелью</p>
+							<span>320 ₽</span>
+						</div>
+						<div class="menu-item">
+							<p>Матча-облако</p>
+							<span>340 ₽</span>
+						</div>
+						<div class="menu-item">
+							<p>Тоник эспрессо</p>
+							<span>290 ₽</span>
+						</div>
+						<div class="menu-item">
+							<p>Какао с маршмеллоу</p>
+							<span>280 ₽</span>
+						</div>
+					</div>
+					<div class="card">
+						<h4>Завтраки весь день</h4>
+						<div class="menu-item">
+							<p>Тост с яйцом и авокадо</p>
+							<span>420 ₽</span>
+						</div>
+						<div class="menu-item">
+							<p>Гранола с сезонными фруктами</p>
+							<span>360 ₽</span>
+						</div>
+						<div class="menu-item">
+							<p>Круассан с миндальным кремом</p>
+							<span>280 ₽</span>
+						</div>
+						<div class="menu-item">
+							<p>Омлет с травами</p>
+							<span>390 ₽</span>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section id="experience" class="section">
+				<h2 class="section-title">Атмосфера, где рождаются встречи</h2>
+				<div class="grid three">
+					<div class="card">
+						<h4>Уютные зоны</h4>
+						<p>Мягкие диваны, большие окна и световые сценарии под любое настроение.</p>
+					</div>
+					<div class="card">
+						<h4>Музыка и запахи</h4>
+						<p>Тёплый винил, свежая выпечка и ароматы пряностей создают фирменный вайб.</p>
+					</div>
+					<div class="card">
+						<h4>Рабочие места</h4>
+						<p>Розетки у каждого стола, быстрый Wi‑Fi и тишина в дневные часы.</p>
+					</div>
+				</div>
+			</section>
+
+			<section id="roastery" class="section">
+				<h2 class="section-title">Собственная обжарка и магазин зерна</h2>
+				<div class="grid three">
+					<div class="card">
+						<h4>Еженедельные лоты</h4>
+						<p>Эфиопия, Колумбия, Кения — всегда 4 свежих сорта под фильтр и эспрессо.</p>
+					</div>
+					<div class="card">
+						<h4>Пробники и подписка</h4>
+						<p>Пакеты 125 г, сеты дегустации и ежемесячная доставка к порогу.</p>
+					</div>
+					<div class="card">
+						<h4>Обучение</h4>
+						<p>Каппинги по воскресеньям и экспресс-курс по воронке для гостей.</p>
+					</div>
+				</div>
+			</section>
+
+			<section id="visit" class="section">
+				<h2 class="section-title">Заглянуть в гости</h2>
+				<div class="grid three">
+					<div class="card">
+						<h4>Адрес</h4>
+						<p>ул. Столешников переулок, 5 • 3 минуты от метро «Театральная».</p>
+					</div>
+					<div class="card">
+						<h4>Время работы</h4>
+						<p>Пн–Пт 08:00–22:00 · Сб–Вс 09:00–23:00.</p>
+					</div>
+					<div class="card">
+						<h4>Связь</h4>
+						<p>+7 (900) 555‑11‑88 · hello@okocoffee.ru</p>
+					</div>
+				</div>
+			</section>
+
+			<footer class="footer">
+				<p>Oko Coffee · Кофе, который остаётся в памяти.</p>
+			</footer>
+		</div>
+	</main>
+</Base>
