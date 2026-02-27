@@ -1,0 +1,35 @@
+---
+import '../styles/global.css';
+
+const {
+	title = 'Oko Coffee — Городская кофейня',
+	description = 'Авторская кофейня с обжаркой, завтраками и уютным пространством в центре города.',
+} = Astro.props;
+---
+<!doctype html>
+<html lang="ru">
+	<head>
+		<!-- Google tag (gtag.js) -->
+		<script async src="https://www.googletagmanager.com/gtag/js?id=G-9LLD6TE887"></script>
+		<script>
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'G-9LLD6TE887');
+		</script>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>{title}</title>
+		<meta name="description" content={description} />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			rel="stylesheet"
+			href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Work+Sans:wght@300;400;500;600&display=swap"
+		/>
+	</head>
+	<body>
+		<slot />
+	</body>
+</html>
